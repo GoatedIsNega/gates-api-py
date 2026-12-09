@@ -1,0 +1,748 @@
+[
+  {
+    "site": "https://ancutiecreations.com",
+    "outcome": "PROCESSING_ERROR"
+  },
+  {
+    "site": "https://sweetiepie210.myshopify.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://shop.spam.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://millerbeesupply.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://roysrockets.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://dingall.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://violettestickers.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://polarfilament.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://brickmini.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://napieroutdoors.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://store.graphql.org",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://fuzzyloondesigns.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://slicklocks.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://arkansas-outdoor-power-equipment.myshopify.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://obsurfandskate.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://deltacowebstore.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.performance-pcs.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://mood.design",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://merch.outlawbeer.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://slaynsteelco.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://challengecoinnation.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://decalsbymelissa.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://ilymyl.myshopify.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://dust-dreams-boutique.myshopify.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://donnadsboutique.myshopify.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://earvolution.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://pacificparadiseprints.shop",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://sugly.net",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://gratiadesignco.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://www.rhodypepper.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://electro-smith.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://stickyriceco.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://bughunterbug.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://westernweartexas.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://www.darklab.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.coleyhome.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://jordanvalleydesigns.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.thepaperquillingshop.com",
+    "outcome": "PROCESSING_ERROR"
+  },
+  {
+    "site": "https://adropintheoceanshop.com",
+    "outcome": {
+      "Response": "Invalid Payment Method",
+      "Result": "DECLINED"
+    },
+    "response": "Invalid Payment Method",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://i55bookfairs.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://the-mammoth-site.myshopify.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://alpenglowsupply.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://passionworks.org",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://cjstickershop.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://plantflix.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://hallmarkscrapbook.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://laylebymail.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://theclayfulco.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.readkaleidoscope.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://geekishglitterlacquer.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://ivyandpearlboutique.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://kitchencrop.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.sanjosemade.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://shopcrescentcityclay.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://sterling-ink.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.pipsticks.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://pipsticks.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://getnokes.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://threekeyscoffee.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://poppyspatina.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://littlethingsstudio.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://thriveecosystems.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://vinyldisorder.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://catchamerica.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://wilderess.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://noelleearrings.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://armstrongoutpost.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.bearwallowherbs.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://sugarnspiceartworks.myshopify.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://coconutbarrel.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.kartboy.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.brokeallday.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://numberonelaboratory.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://www.storeyfamilyfarm.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://relishbrand.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://papierplume.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://cowsandcrayons.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://vyoletshop.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://perennialsoaps.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://shop.iyasumehawaii.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.fitzwrightfire.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://healingherbalsoups.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://coronadobrewing.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://brissonte.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shop.cuyamabuckhorn.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://stickerpickle.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shoporlandopride.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://fitzwrightfire.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://jealousdevilshop.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://bigtexan.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.parcelpaper.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://kaldikollective.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.vanderslicekustomshop.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://hoppybunnyshop.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://vanderslicekustomshop.com",
+    "outcome": "PROPOSAL_FAILED"
+  },
+  {
+    "site": "https://whatifcreations.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://malwestdesign.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://aspire-pavers.myshopify.com",
+    "outcome": "SITE_UNREACHABLE"
+  },
+  {
+    "site": "https://littledaydreamco.com",
+    "outcome": "PROCESSING_ERROR"
+  },
+  {
+    "site": "https://store.vermontpublic.org",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://bagito.co",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://carlisleprintz.myshopify.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shop.caninestars.org",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.decornapkins.com",
+    "outcome": "PROCESSING_ERROR"
+  },
+  {
+    "site": "https://www.meowingtons.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://griffinpockettool.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.shopisabellerose.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://funscreations.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://laughingwomancraftsandsupplies.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://florawestdesign.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://burntkitchen.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://www.glossier.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://sunnydaysny.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://detailersociety.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://cleetusmcfarland.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://seamtecglobal.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://www.teamblonde.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://purecosmetics.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://expressionmed.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://worldflagsdirect.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://lincolncitygifts.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.beachesandbeans.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://offthewagon.myshopify.com",
+    "outcome": "SESSION_TOKEN_EMPTY"
+  },
+  {
+    "site": "https://mettle-rings.myshopify.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://castagaintackle.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://trailform.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://fowers-games.myshopify.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://xarifoods.com",
+    "outcome": "SUBMIT_FAILED"
+  },
+  {
+    "site": "https://yallsweettea.com",
+    "outcome": "SUBMIT_FAILED"
+  }
+]

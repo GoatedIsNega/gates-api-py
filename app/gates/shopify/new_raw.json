@@ -1,0 +1,1197 @@
+[
+  {
+    "site": "https://accentpaddles.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "42074727809118",
+    "price": "1.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://affordableturf.us",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "45203980320975",
+    "price": "1.4",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://3of7projectstore.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49059376988444",
+    "price": "2.99",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://3bears.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "44718983741704",
+    "price": "1.49",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://aeratea.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "42815766790303",
+    "price": "2.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://808artdesign.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "50535942357312",
+    "price": "0.5"
+  },
+  {
+    "site": "https://alexarayburnstore.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "40508041822326",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://allstarqb.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "35760561258651",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://allbirds.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "42436493115472",
+    "price": "0.8"
+  },
+  {
+    "site": "https://allgds.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "37795379183787",
+    "price": "2.99"
+  },
+  {
+    "site": "https://ambrosine.shop",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "58219410784337",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://americangirl.com",
+    "outcome": "PROPOSAL_FAILED",
+    "variant": "49315757228222",
+    "price": "3.0"
+  },
+  {
+    "site": "https://avfigures.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "40244978614354",
+    "price": "0.37"
+  },
+  {
+    "site": "https://anseladams.org",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "47457857798433",
+    "price": "0.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://annieetsescoutures.com",
+    "outcome": "PROPOSAL_FAILED",
+    "variant": "46050984132823",
+    "price": "0.3"
+  },
+  {
+    "site": "https://backslopetools.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "53286236389665",
+    "price": "1.95"
+  },
+  {
+    "site": "https://airstreamsupplycompany.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "51974622118177",
+    "price": "0.5"
+  },
+  {
+    "site": "https://aquahuna.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "42884465721419",
+    "price": "1.0"
+  },
+  {
+    "site": "https://bananapuddingfest.org",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "44081010770141",
+    "price": "1.0"
+  },
+  {
+    "site": "https://bioseaweedgel.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "32351967477854",
+    "price": "0.25"
+  },
+  {
+    "site": "https://bellabreez.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "55505886380200",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://bearwallowherbs.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "45261012992153",
+    "price": "2.8",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://bicyclewarehouse.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "67962363969638",
+    "price": "1.95",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://bookofmormoncovers.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "45645804994818",
+    "price": "0.99"
+  },
+  {
+    "site": "https://bigagnes.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "46395609252089",
+    "price": "0.95",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://bonbonbon.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "47361712914751",
+    "price": "1.0"
+  },
+  {
+    "site": "https://bradshawblanks.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "45781206434050",
+    "price": "1.99",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://c3powersportsusa.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "46526557487389",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://biologyproducts.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "42494765891665",
+    "price": "0.49"
+  },
+  {
+    "site": "https://carnationcollection.phimu.org",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "8290104344623",
+    "price": "2.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://blindgrass.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "44710895222871",
+    "price": "3.0"
+  },
+  {
+    "site": "https://charmboxkids.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "46192423239913",
+    "price": "0.98"
+  },
+  {
+    "site": "https://championtrophies.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "48604571173036",
+    "price": "0.95"
+  },
+  {
+    "site": "https://chazdean.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "46370128822439",
+    "price": "0.98"
+  },
+  {
+    "site": "https://constructionsticker.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "39768337449120",
+    "price": "0.75"
+  },
+  {
+    "site": "https://candyconfusion.ca",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "46639559180484",
+    "price": "0.99"
+  },
+  {
+    "site": "https://cocoadaisy.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "68121571262737",
+    "price": "1.65"
+  },
+  {
+    "site": "https://danaateoatmeal.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "51958269903149",
+    "price": "1.0"
+  },
+  {
+    "site": "https://dockbuilders.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "47746839085140",
+    "price": "1.52",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://dogandhunt.net",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "68032081559833",
+    "price": "2.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://dreamingoftheseafabrics.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "68501736489264",
+    "price": "1.99",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://dearlybridal.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "68554644488436",
+    "price": "3.0"
+  },
+  {
+    "site": "https://definenutrition.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "54891628658972",
+    "price": "3.0"
+  },
+  {
+    "site": "https://coleyhome.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "53362241732975",
+    "price": "1.0"
+  },
+  {
+    "site": "https://drinkchapters.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49148211167545",
+    "price": "2.06",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://edelweisspost.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "44904733081852",
+    "price": "2.75",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://elisabethwheatley.com",
+    "outcome": "PROPOSAL_FAILED",
+    "variant": "51701372223713",
+    "price": "2.99"
+  },
+  {
+    "site": "https://elle-cree.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "44372547633386",
+    "price": "0.25",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://feralnotions.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49751961272535",
+    "price": "1.16",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://fidgettoysplus.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "36040224178341",
+    "price": "0.25",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://ghicorals.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "62877360193695",
+    "price": "0.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://gatheredbotanicals.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "47974313001154",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://greenolivesoaps.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "44196095525162",
+    "price": "2.0"
+  },
+  {
+    "site": "https://electronicsandbatteries.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "51337890693284",
+    "price": "0.2"
+  },
+  {
+    "site": "https://gupshupgreetings.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "37947910881450",
+    "price": "2.99"
+  },
+  {
+    "site": "https://inloveartshop.com",
+    "outcome": {
+      "Response": "Card Declined",
+      "Result": "DECLINED"
+    },
+    "variant": "35740584607893",
+    "price": "1.99",
+    "response": "Card Declined",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://integritycoinstore.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "50375383220462",
+    "price": "1.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://essentials.banyantree.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "42655625445458",
+    "price": "3.0"
+  },
+  {
+    "site": "https://jigglescents.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "49385969385758",
+    "price": "0.3"
+  },
+  {
+    "site": "https://jbprince.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "46627578511608",
+    "price": "3.9"
+  },
+  {
+    "site": "https://imperialtropicals.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "54128859808051",
+    "price": "1.99"
+  },
+  {
+    "site": "https://irod.stoprust.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "68297776234792",
+    "price": "0.55"
+  },
+  {
+    "site": "https://joliespartyshop.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "40110793916613",
+    "price": "0.8"
+  },
+  {
+    "site": "https://kaimademilkcookies.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "42337901117592",
+    "price": "0.98"
+  },
+  {
+    "site": "https://jpgamingusa.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "44985564201189",
+    "price": "2.99"
+  },
+  {
+    "site": "https://littlellamacompany.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "45610561142937",
+    "price": "1.75"
+  },
+  {
+    "site": "https://kcbrewsupply.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "40162002696",
+    "price": "0.14"
+  },
+  {
+    "site": "https://maxandmoose.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "44932331471036",
+    "price": "0.98"
+  },
+  {
+    "site": "https://kidsrideshotgun.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "44078477344968",
+    "price": "0.98"
+  },
+  {
+    "site": "https://meadowandmae.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "51090331468072",
+    "price": "2.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://mountain-intaglio.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "15682397339759",
+    "price": "1.0"
+  },
+  {
+    "site": "https://microesim.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "48962048852245",
+    "price": "0.43"
+  },
+  {
+    "site": "https://lt.plusminusco.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "30682952269927",
+    "price": "4.95"
+  },
+  {
+    "site": "https://mydocumentedlife.net",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "67890889457716",
+    "price": "1.25",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://muddycreektags.com",
+    "outcome": "PROPOSAL_FAILED",
+    "variant": "40698908966964",
+    "price": "0.3"
+  },
+  {
+    "site": "https://lowlifemtl.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "5653696053279",
+    "price": "2.0"
+  },
+  {
+    "site": "https://kingsloot.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "41852380971199",
+    "price": "1.0"
+  },
+  {
+    "site": "https://myhappyplacestickers.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "54911026200894",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://mojo-jojoplans.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "41166319222920",
+    "price": "0.75"
+  },
+  {
+    "site": "https://neverenoughstitches.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "48183310418097",
+    "price": "1.16",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://oldbarreltea.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "46760505639050",
+    "price": "0.98"
+  },
+  {
+    "site": "https://ottlite.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "43773154885686",
+    "price": "2.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://onestopcups.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49312850739451",
+    "price": "3.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://passionresources.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "7224734253117",
+    "price": "2.99"
+  },
+  {
+    "site": "https://poppin.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "41359290761331",
+    "price": "3.0"
+  },
+  {
+    "site": "https://nettingpros.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "48626850758945",
+    "price": "0.39"
+  },
+  {
+    "site": "https://oceancreationshawaii.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "43690298769450",
+    "price": "1.0"
+  },
+  {
+    "site": "https://rangeleyflyshop.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "31283059851325",
+    "price": "1.8",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://nuts.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "71080223080470",
+    "price": "0.81"
+  },
+  {
+    "site": "https://quicheteas.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "46833823023327",
+    "price": "2.91"
+  },
+  {
+    "site": "https://planterhomawholesale.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "45885915431149",
+    "price": "1.0"
+  },
+  {
+    "site": "https://phidonpens.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "68221067395293",
+    "price": "2.0"
+  },
+  {
+    "site": "https://rhinocoffee.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "50699932270881",
+    "price": "1.0"
+  },
+  {
+    "site": "https://sfsustainable.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "53408818856225",
+    "price": "2.95"
+  },
+  {
+    "site": "https://reddirtbaitcompany.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "42780149743794",
+    "price": "0.99"
+  },
+  {
+    "site": "https://racedayquads.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "67875939123313",
+    "price": "1.29"
+  },
+  {
+    "site": "https://shop.americanflattrack.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "41564353396813",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shop-us.kurzgesagt.org",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "50799330426928",
+    "price": "0.5"
+  },
+  {
+    "site": "https://scorenn.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "44969654747290",
+    "price": "2.99"
+  },
+  {
+    "site": "https://shop.avaltafc.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "40896427393059",
+    "price": "1.0"
+  },
+  {
+    "site": "https://shop.apfa.org",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "46950604112169",
+    "price": "1.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shop.baylorschool.org",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "52261886165285",
+    "price": "0.75",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shop.rayzeek.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "45460286210225",
+    "price": "2.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shop.bushbeans.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "33346191327331",
+    "price": "0.99"
+  },
+  {
+    "site": "https://shopdeca.org",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "39264964477002",
+    "price": "0.35",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shopgreenvilletriumph.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "40367259385954",
+    "price": "1.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shop4-h.org",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "45646018740326",
+    "price": "0.15"
+  },
+  {
+    "site": "https://shopklassiqkidz.com",
+    "outcome": {
+      "Response": "Card Declined",
+      "Result": "DECLINED"
+    },
+    "variant": "52181688910055",
+    "price": "7.0",
+    "response": "Card Declined",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://shoprichmondsoccer.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "48168981922093",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://smallkindsoaps.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "39437649477790",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://simbye.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "54820410458450",
+    "price": "1.99"
+  },
+  {
+    "site": "https://slaywayproducts.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "40438208954567",
+    "price": "2.0"
+  },
+  {
+    "site": "https://skye1204gaming.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "52073256419545",
+    "price": "0.99"
+  },
+  {
+    "site": "https://shopninimart.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "40985365348481",
+    "price": "3.0"
+  },
+  {
+    "site": "https://so1apparel.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "46510050377885",
+    "price": "3.0"
+  },
+  {
+    "site": "https://simplegoodgifts.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "67729113481350",
+    "price": "0.3"
+  },
+  {
+    "site": "https://soapsbylyss.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "44003606266008",
+    "price": "2.1"
+  },
+  {
+    "site": "https://sorrelsouth.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49387699470638",
+    "price": "0.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://studiododge.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "44056943755436",
+    "price": "3.0"
+  },
+  {
+    "site": "https://sweetstreamflytying.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "51455618810069",
+    "price": "0.99"
+  },
+  {
+    "site": "https://theartofsoccer.shop",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "47757517979813",
+    "price": "1.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://theboudoirkey.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49076178911562",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://thegoodlifestoreyork.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "42407346077933",
+    "price": "0.15"
+  },
+  {
+    "site": "https://soavefaire.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "5070959050781",
+    "price": "0.09"
+  },
+  {
+    "site": "https://softtouchnailproducts.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "45737244066087",
+    "price": "0.65"
+  },
+  {
+    "site": "https://timewarpboulder.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49691052048502",
+    "price": "2.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://theragcompany.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "67441705091443",
+    "price": "2.95",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://thebookmarkery.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "48066837053598",
+    "price": "1.25"
+  },
+  {
+    "site": "https://thethriftybot.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "68215499555115",
+    "price": "1.39",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://toothpod.co",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "45356080398508",
+    "price": "2.0"
+  },
+  {
+    "site": "https://www.jbprince.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "46627578511608",
+    "price": "3.9"
+  },
+  {
+    "site": "https://www.littlestarplans.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "55947785076902",
+    "price": "1.0"
+  },
+  {
+    "site": "https://thepouchshop.com.au",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "39304119025727",
+    "price": "0.05"
+  },
+  {
+    "site": "https://vr-wave.store",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "42002211864736",
+    "price": "1.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://westandwillow.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "40603080261694",
+    "price": "0.98"
+  },
+  {
+    "site": "https://unwoundyarn.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "45383195590703",
+    "price": "2.0"
+  },
+  {
+    "site": "https://www.malie.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "41908055507059",
+    "price": "0.5",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.pour-n-restore.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "42233098436824",
+    "price": "0.99"
+  },
+  {
+    "site": "https://www.pour-et.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "42189499007038",
+    "price": "2.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.postpack.co.uk",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "50626410283348",
+    "price": "0.28",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.thethriftybot.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "68215499555115",
+    "price": "1.39",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.skinauthority.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "45862024642722",
+    "price": "3.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://xcancerstore.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "42097552720063",
+    "price": "2.0"
+  },
+  {
+    "site": "https://www.pro1tek.com",
+    "outcome": "SESSION_TOKEN_EMPTY",
+    "variant": "44768866468153",
+    "price": "1.0"
+  },
+  {
+    "site": "https://yarndesignersboutique.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49652822278357",
+    "price": "1.19",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://xeric.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "42986252763314",
+    "price": "1.99",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://zefirowaste.com",
+    "outcome": {
+      "Response": "CARD_DECLINED",
+      "Result": "DECLINED"
+    },
+    "variant": "49605094080797",
+    "price": "1.0",
+    "response": "CARD_DECLINED",
+    "result": "DECLINED"
+  },
+  {
+    "site": "https://www.mymedictr.org",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "39348837351520",
+    "price": "0.55"
+  },
+  {
+    "site": "https://www.vermontnutfree.com",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "52935509737653",
+    "price": "2.57"
+  },
+  {
+    "site": "https://ymcagear.com.au",
+    "outcome": "SUBMIT_FAILED",
+    "variant": "45026339389616",
+    "price": "1.35"
+  }
+]

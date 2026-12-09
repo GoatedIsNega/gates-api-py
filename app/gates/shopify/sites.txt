@@ -1,0 +1,644 @@
+Site : https://violettestickers.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.01
+
+Site : https://ancutiecreations.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.15
+
+Site : https://millerbeesupply.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.17
+
+Site : https://roysrockets.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.25
+
+Site : https://shop.spam.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.25
+
+Site : https://polarfilament.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.25
+
+Site : https://sweetiepie210.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.5
+
+Site : https://dingall.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.5
+
+Site : https://store.graphql.org
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.5
+
+Site : https://napieroutdoors.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.5
+
+Site : https://brickmini.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.5
+
+Site : https://slicklocks.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.55
+
+Site : https://arkansas-outdoor-power-equipment.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.59
+
+Site : https://www.performance-pcs.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.59
+
+Site : https://obsurfandskate.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.65
+
+Site : https://fuzzyloondesigns.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.75
+
+Site : https://deltacowebstore.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.89
+
+Site : https://slaynsteelco.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://challengecoinnation.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://mood.design
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://pacificparadiseprints.shop
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://merch.outlawbeer.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://ilymyl.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://decalsbymelissa.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://dust-dreams-boutique.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://donnadsboutique.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $0.99
+
+Site : https://electro-smith.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.0
+
+Site : https://earvolution.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.0
+
+Site : https://gratiadesignco.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.0
+
+Site : https://www.rhodypepper.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.0
+
+Site : https://sugly.net
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.0
+
+Site : https://stickyriceco.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.0
+
+Site : https://bughunterbug.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.0
+
+Site : https://www.darklab.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.06
+
+Site : https://www.coleyhome.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.1
+
+Site : https://i55bookfairs.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.1
+
+Site : https://westernweartexas.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.25
+
+Site : https://jordanvalleydesigns.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.25
+
+Site : https://the-mammoth-site.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.25
+
+Site : https://adropintheoceanshop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.5
+
+Site : https://passionworks.org
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.5
+
+Site : https://www.thepaperquillingshop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.5
+
+Site : https://laylebymail.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.5
+
+Site : https://plantflix.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.6
+
+Site : https://alpenglowsupply.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.79
+
+Site : https://theclayfulco.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.99
+
+Site : https://hallmarkscrapbook.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.99
+
+Site : https://cjstickershop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.99
+
+Site : https://kitchencrop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $1.99
+
+Site : https://ivyandpearlboutique.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.0
+
+Site : https://www.sanjosemade.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.0
+
+Site : https://sterling-ink.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.0
+
+Site : https://www.readkaleidoscope.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.0
+
+Site : https://geekishglitterlacquer.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.0
+
+Site : https://getnokes.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.0
+
+Site : https://threekeyscoffee.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.0
+
+Site : https://shopcrescentcityclay.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.1
+
+Site : https://www.pipsticks.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.13
+
+Site : https://pipsticks.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.14
+
+Site : https://poppyspatina.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.14
+
+Site : https://vinyldisorder.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.18
+
+Site : https://catchamerica.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.2
+
+Site : https://thriveecosystems.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.24
+
+Site : https://littlethingsstudio.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.39
+
+Site : https://sugarnspiceartworks.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.49
+
+Site : https://wilderess.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.5
+
+Site : https://coconutbarrel.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.5
+
+Site : https://noelleearrings.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.5
+
+Site : https://www.kartboy.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.5
+
+Site : https://www.brokeallday.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.5
+
+Site : https://armstrongoutpost.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.75
+
+Site : https://www.bearwallowherbs.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.8
+
+Site : https://papierplume.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $2.95
+
+Site : https://relishbrand.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://numberonelaboratory.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://www.storeyfamilyfarm.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://perennialsoaps.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://shop.iyasumehawaii.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://www.fitzwrightfire.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://shoporlandopride.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://cowsandcrayons.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://vyoletshop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://fitzwrightfire.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.0
+
+Site : https://healingherbalsoups.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.16
+
+Site : https://coronadobrewing.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.3
+
+Site : https://shop.cuyamabuckhorn.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.3
+
+Site : https://brissonte.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.5
+
+Site : https://bigtexan.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.5
+
+Site : https://stickerpickle.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.69
+
+Site : https://www.vanderslicekustomshop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.83
+
+Site : https://vanderslicekustomshop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.84
+
+Site : https://jealousdevilshop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $3.99
+
+Site : https://www.parcelpaper.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.0
+
+Site : https://hoppybunnyshop.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.0
+
+Site : https://kaldikollective.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.0
+
+Site : https://store.vermontpublic.org
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.0
+
+Site : https://www.meowingtons.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.0
+
+Site : https://whatifcreations.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.0
+
+Site : https://shop.caninestars.org
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.23
+
+Site : https://malwestdesign.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.5
+
+Site : https://bagito.co
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.94
+
+Site : https://carlisleprintz.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.99
+
+Site : https://aspire-pavers.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $4.99
+
+Site : https://littledaydreamco.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.0
+
+Site : https://laughingwomancraftsandsupplies.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.0
+
+Site : https://florawestdesign.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.0
+
+Site : https://griffinpockettool.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.0
+
+Site : https://www.shopisabellerose.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.0
+
+Site : https://www.decornapkins.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.12
+
+Site : https://funscreations.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.4
+
+Site : https://sunnydaysny.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.43
+
+Site : https://burntkitchen.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.49
+
+Site : https://www.glossier.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.49
+
+Site : https://cleetusmcfarland.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.49
+
+Site : https://seamtecglobal.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.5
+
+Site : https://www.teamblonde.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.5
+
+Site : https://worldflagsdirect.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.74
+
+Site : https://detailersociety.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $5.99
+
+Site : https://purecosmetics.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.0
+
+Site : https://expressionmed.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.06
+
+Site : https://fowers-games.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.5
+
+Site : https://www.beachesandbeans.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.98
+
+Site : https://castagaintackle.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.98
+
+Site : https://offthewagon.myshopify.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.99
+
+Site : https://lincolncitygifts.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.99
+
+Site : https://yallsweettea.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.99
+
+Site : https://xarifoods.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $6.99
+
+Site : https://mettle-rings.myshopify.com
+Gateway : Shopify Payments
+Response : Submit Failed: #<Checkouts::One::Negotiation::ObfuscatedErrorWrapper:0x00007df09ee0bac0>
+Price : $7.0
+
+Site : https://trailform.com
+Gateway : Shopify Payments
+Response : GENERIC_ERROR 
+Price : $7.0
