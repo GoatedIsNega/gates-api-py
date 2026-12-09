@@ -1,18 +1,26 @@
 import os
 import random
 import threading
+import time
 
 FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "good_sites.txt")
 
+COOLDOWN_SECONDS = 300
+STRIKE_LIMIT = 3
+
 _lock = threading.Lock()
 _cache = {"mtime": None, "rows": []}
-_fails = {}
+_strikes = {}
+_cooldown = {}
 
 
 def _load():
     if not os.path.exists(FILE):
         return []
-    stamp = os.path.getmtime(FILE)
+    try:
+        stamp = os.path.getmtime(FILE)
+    except OSError:
+        return []
     if _cache["mtime"] == stamp and _cache["rows"]:
         return _cache["rows"]
     rows = []
@@ -46,51 +54,69 @@ def _load():
     return rows
 
 
+def _available(rows, now):
+    out = []
+    for row in rows:
+        until = _cooldown.get(row["store"])
+        if until is not None and until > now:
+            continue
+        out.append(row)
+    return out
+
+
 def all_rows():
     with _lock:
         return list(_load())
 
 
 def pick(exclude=None):
+    now = time.monotonic()
     with _lock:
         rows = _load()
-    if not rows:
+        pool = _available(rows, now)
+        if not pool:
+            pool = rows
+        if exclude:
+            narrowed = [r for r in pool if r["store"] not in exclude]
+            if narrowed:
+                pool = narrowed
+    if not pool:
         return None
-    if exclude:
-        rows = [r for r in rows if r["store"] not in exclude] or rows
-    return random.choice(rows)
+    return random.choice(pool)
+
+
+def reward(store):
+    if not store:
+        return
+    with _lock:
+        _strikes.pop(store, None)
+        _cooldown.pop(store, None)
 
 
 def penalize(store):
     if not store:
         return 0
+    now = time.monotonic()
     with _lock:
-        _fails[store] = _fails.get(store, 0) + 1
-        return _fails[store]
+        strikes = _strikes.get(store, 0) + 1
+        _strikes[store] = strikes
+        if strikes >= STRIKE_LIMIT:
+            _cooldown[store] = now + COOLDOWN_SECONDS
+            _strikes[store] = 0
+        return strikes
 
 
-def evict(store):
-    if not store:
-        return False
-    with _lock:
-        rows = _load()
-        keep = [r for r in rows if r["store"] != store]
-        if len(keep) == len(rows):
-            return False
-        lines = []
-        for row in keep:
-            parts = [row["store"], row["gate"], row["variant"]]
-            if row.get("price"):
-                parts.append(row["price"])
-            lines.append(":".join(parts))
-        with open(FILE, "w", encoding="utf-8", newline="\n") as handle:
-            handle.write("\n".join(lines) + "\n")
-        _fails.pop(store, None)
-        _cache["mtime"] = None
-        _cache["rows"] = []
-    return True
+def cooling(store):
+    until = _cooldown.get(store)
+    return until is not None and until > time.monotonic()
 
 
 def count():
     with _lock:
         return len(_load())
+
+
+def available_count():
+    now = time.monotonic()
+    with _lock:
+        return len(_available(_load(), now))

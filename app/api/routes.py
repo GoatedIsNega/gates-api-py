@@ -14,7 +14,6 @@ router = APIRouter()
 _TRUTHY = frozenset({"1", "true", "yes", "on", "y"})
 
 AUTO_TRIES = 6
-EVICT_AFTER = 5
 
 
 def _pick(params, *names):
@@ -141,12 +140,13 @@ async def auto(request: Request):
         result["Variant"] = row["variant"]
         result["Attempts"] = len(tried)
         if result.get("Result") in ("APPROVED", "CHARGED"):
+            pool.reward(row["store"])
             break
         code = str(result.get("Response") or "").strip().upper()
         if code not in UNRESOLVED:
+            pool.reward(row["store"])
             break
-        if pool.penalize(row["store"]) >= EVICT_AFTER:
-            pool.evict(row["store"])
+        pool.penalize(row["store"])
     if result is None:
         return JSONResponse({"Results": [], "Count": 0, "Good": total})
     result["elapsed_ms"] = round((time.perf_counter() - started) * 1000, 2)
@@ -157,4 +157,4 @@ async def auto(request: Request):
 async def health():
     from app.gates.shopify import pool
 
-    return JSONResponse({"ok": True, "gates": len(REGISTRY), "good": pool.count()})
+    return JSONResponse({"ok": True, "gates": len(REGISTRY), "good": pool.count(), "available": pool.available_count()})
