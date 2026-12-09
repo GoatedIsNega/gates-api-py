@@ -3,4 +3,5 @@ uvicorn
 aiohttp
 aiohttp-socks
 brotli
+cryptography
 uvloop; sys_platform != "win32"
