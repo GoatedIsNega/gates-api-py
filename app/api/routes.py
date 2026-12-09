@@ -13,6 +13,9 @@ router = APIRouter()
 
 _TRUTHY = frozenset({"1", "true", "yes", "on", "y"})
 
+AUTO_TRIES = 6
+EVICT_AFTER = 5
+
 
 def _pick(params, *names):
     for name in names:
@@ -100,6 +103,7 @@ async def gates_list():
 @router.get("/auto")
 async def auto(request: Request):
     from app.gates.shopify import pool
+    from app.core.result import UNRESOLVED
 
     params = request.query_params
     raw_cc = _pick(params, "cc", "card", "ccs")
@@ -112,19 +116,39 @@ async def auto(request: Request):
     entry = REGISTRY.get("shopify")
     if entry is None:
         return JSONResponse(verdict("GATEWAY_UNAVAILABLE", "charge", gateway="shopify"), status_code=404)
-    row = pool.pick()
-    if row is None:
+    total = pool.count()
+    if not total:
         return JSONResponse({"Results": [], "Count": 0, "Good": 0})
-    merged = dict(params)
-    merged["variant"] = row["variant"]
-    if row.get("price"):
-        merged["price"] = row["price"]
-    req = Req("shopify", row.get("price"), card, proxy, useproxy, merged, raw_cc, row["store"], "charge")
     started = time.perf_counter()
-    result = await run_entry(entry, req)
-    result["Gate"] = entry.name
-    result["Site"] = row["store"]
-    result["Variant"] = row["variant"]
+    tried = set()
+    result = None
+    row = None
+    attempts = min(total, AUTO_TRIES)
+    for _ in range(attempts):
+        row = pool.pick(tried)
+        if row is None:
+            break
+        tried.add(row["store"])
+        merged = dict(params)
+        merged["variant"] = row["variant"]
+        merged["fast"] = "1"
+        if row.get("price"):
+            merged["price"] = row["price"]
+        req = Req("shopify", row.get("price"), card, proxy, useproxy, merged, raw_cc, row["store"], "charge")
+        result = await run_entry(entry, req)
+        result["Gate"] = entry.name
+        result["Site"] = row["store"]
+        result["Variant"] = row["variant"]
+        result["Attempts"] = len(tried)
+        if result.get("Result") in ("APPROVED", "CHARGED"):
+            break
+        code = str(result.get("Response") or "").strip().upper()
+        if code not in UNRESOLVED:
+            break
+        if pool.penalize(row["store"]) >= EVICT_AFTER:
+            pool.evict(row["store"])
+    if result is None:
+        return JSONResponse({"Results": [], "Count": 0, "Good": total})
     result["elapsed_ms"] = round((time.perf_counter() - started) * 1000, 2)
     return JSONResponse(result)
 

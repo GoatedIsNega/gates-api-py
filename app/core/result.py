@@ -60,6 +60,23 @@ LIVE = frozenset(
 
 SETTLED = frozenset({SUCCESS})
 
+UNRESOLVED = frozenset(
+    {
+        UNKNOWN_DECLINE,
+        PROCESSING_ERROR,
+        SITE_UNREACHABLE,
+        OUT_OF_STOCK,
+        SESSION_EMPTY,
+        NO_SIGNATURE,
+        PROPOSAL_FAILED,
+        SUBMIT_FAILED,
+        TIMEOUT,
+        NO_RESPONSE,
+        PROXY_DEAD,
+        GATEWAY_UNAVAILABLE,
+    }
+)
+
 RETRYABLE = frozenset(
     {
         PROCESSING_ERROR,
@@ -113,6 +130,12 @@ CANONICAL = frozenset(
         TIMEOUT,
         NO_RESPONSE,
         UNKNOWN_DECLINE,
+        SITE_UNREACHABLE,
+        OUT_OF_STOCK,
+        SESSION_EMPTY,
+        NO_SIGNATURE,
+        PROPOSAL_FAILED,
+        SUBMIT_FAILED,
     }
 )
 

@@ -130,7 +130,8 @@ async def shopify(req):
     pinned_variant = _variant_param(req)
     pinned_price = _price_param(req) or req.price
     last = R.PROCESSING_ERROR
-    for attempt in range(2):
+    attempts = 1 if str(req.params.get("fast") or "").strip().lower() in ("1", "true", "yes", "on") else 2
+    for attempt in range(attempts):
         fp = FP.build()
         try:
             outcome = await _walk(store, req, fp, proxy, pinned_variant, pinned_price)
@@ -147,6 +148,6 @@ async def shopify(req):
         ):
             return outcome
         last = outcome
-        if attempt == 0:
+        if attempt + 1 < attempts:
             await asyncio.sleep(0.4)
     return last

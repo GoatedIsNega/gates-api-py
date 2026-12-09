@@ -6,6 +6,7 @@ FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "good_sites.txt"
 
 _lock = threading.Lock()
 _cache = {"mtime": None, "rows": []}
+_fails = {}
 
 
 def _load():
@@ -50,12 +51,44 @@ def all_rows():
         return list(_load())
 
 
-def pick():
+def pick(exclude=None):
     with _lock:
         rows = _load()
     if not rows:
         return None
+    if exclude:
+        rows = [r for r in rows if r["store"] not in exclude] or rows
     return random.choice(rows)
+
+
+def penalize(store):
+    if not store:
+        return 0
+    with _lock:
+        _fails[store] = _fails.get(store, 0) + 1
+        return _fails[store]
+
+
+def evict(store):
+    if not store:
+        return False
+    with _lock:
+        rows = _load()
+        keep = [r for r in rows if r["store"] != store]
+        if len(keep) == len(rows):
+            return False
+        lines = []
+        for row in keep:
+            parts = [row["store"], row["gate"], row["variant"]]
+            if row.get("price"):
+                parts.append(row["price"])
+            lines.append(":".join(parts))
+        with open(FILE, "w", encoding="utf-8", newline="\n") as handle:
+            handle.write("\n".join(lines) + "\n")
+        _fails.pop(store, None)
+        _cache["mtime"] = None
+        _cache["rows"] = []
+    return True
 
 
 def count():
