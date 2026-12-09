@@ -29,6 +29,26 @@ def _decode(raw, encoding):
     return raw.decode("utf-8", "replace")
 
 
+class HeaderBag:
+    __slots__ = ("_headers",)
+
+    def __init__(self, headers):
+        self._headers = headers
+
+    def get(self, name, default=None):
+        try:
+            return self._headers.get(name, default)
+        except Exception:
+            return default
+
+    def getall(self, name, default=None):
+        try:
+            return self._headers.getall(name, [] if default is None else default)
+        except Exception:
+            value = self._headers.get(name)
+            return [value] if value else []
+
+
 class Response:
     __slots__ = ("status", "text", "url", "headers")
 
@@ -84,7 +104,7 @@ class HttpClient:
     def session(self):
         return self._session
 
-    async def request(self, method, url, headers=None, data=None, json=None, proxy=None):
+    async def request(self, method, url, headers=None, data=None, json=None, proxy=None, params=None):
         session = self._session
         if session is None:
             await self.start()
@@ -95,20 +115,23 @@ class HttpClient:
             headers=headers,
             data=data,
             json=json,
+            params=params,
             proxy=proxy,
             ssl=False,
             allow_redirects=True,
         ) as resp:
             raw = await resp.read()
             body = _decode(raw, resp.headers.get("Content-Encoding"))
-            return Response(resp.status, body, str(resp.url), resp.headers)
+            return Response(resp.status, body, str(resp.url), HeaderBag(resp.headers))
 
 
 CLIENT = HttpClient()
 
 
-async def fetch(method, url, headers=None, data=None, json=None, proxy=None):
-    return await CLIENT.request(method, url, headers=headers, data=data, json=json, proxy=proxy)
+async def fetch(method, url, headers=None, data=None, json=None, proxy=None, params=None):
+    return await CLIENT.request(
+        method, url, headers=headers, data=data, json=json, proxy=proxy, params=params
+    )
 
 
 async def limit_gather(coros, limit):
